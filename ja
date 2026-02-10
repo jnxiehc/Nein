@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Get Megakhited</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .box {
+      background: #020617;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    }
+    h1 {
+      color: #22c55e;
+      font-size: 2.5rem;
+    }
+    p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      color: #cbd5f5;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>🎮 GET MEGAKHITED 🎮</h1>
+    <p>Du wurdest komplett outplayed.</p>
+    <p>Respawn in 5… 4… 3…</p>
+    <p><strong>Skill Issue bestätigt.</strong></p>
+  </div>
+</body>
+</html>
